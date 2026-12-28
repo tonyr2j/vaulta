@@ -1,0 +1,6 @@
+{
+  "name": "FinWise",
+  "description": "Personal finance tracker in Indian Rupees (₹) with navy blue and cream design, smart money tips, and installable mobile app support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0B1D3A" />
+  <rect x="44" y="44" width="424" height="424" rx="76" fill="none" stroke="#B4893E" stroke-opacity="0.35" stroke-width="6" />
+  <!-- Crisp geometric Rupee symbol in cream -->
+  <g fill="#FAF6EE">
+    <rect x="166" y="138" width="180" height="32" rx="8" />
+    <rect x="166" y="198" width="180" height="28" rx="8" />
+    <path d="M166 138 h88 c56 0 92 31 92 78 c0 48 -35 80 -92 80 h-26 l96 86 h-48 l-102 -92 v-24 h64 c36 0 58 -18 58 -48 c0 -30 -22 -48 -58 -48 h-72 z" />
+  </g>
+  <circle cx="348" cy="364" r="18" fill="#B4893E" />
+</svg>
